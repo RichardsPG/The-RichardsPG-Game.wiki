@@ -14,7 +14,10 @@
 * Leader
 * Motioning schedule 
 
+***
+
 ### CHAN Hoi Wan
+#### Nickname - Iris
 #### Skills
 * Communication 
 * Marketing 
