@@ -31,11 +31,71 @@
 * Questionnaire
 
 ### KONG Yu Ching
+#### Nickname - Crescent
+#### Skills
+* Promotion
+* Documentation
+* Presentation
+* Basic graphical skills (AI)
+
+#### Interests
+* Communicate with people
+* Reading
+
+#### Role
+* Documentation
+* Technical Support
 
 ### KWAN Leung Yu
+#### Nickname - Anson
+#### Skills
+* Documentation
+* Graphic Design
+* Programming
+
+#### Interests
+* Learning New Things
+* Photography/Cinematography
+
+#### Role
+* Front-end Designer
 
 ### Yip Kai Yan
+#### Nickname - Eunice
+#### Skills
+* Documentation
+* Marketing
+* Communication
+
+#### Interests
+* Travelling
+
+#### Role
+* Documentation
 
 ### XU Haiyan
+#### Nickname - Sonia
+#### Skills
+* Documentation
+* Programming
+
+#### Interests
+* Drinking Cola
+
+#### Role
+* Programmer
 
 ### ZHENG Haoyu
+#### Nickname - Peter Rats
+#### Skills
+* Video Design
+* Programming
+* Communication
+
+#### Interests
+* Cycling
+* Football
+* WeiQi
+
+#### Role
+* Programmer
