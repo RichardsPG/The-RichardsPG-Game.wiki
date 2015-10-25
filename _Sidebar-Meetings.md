@@ -1,5 +1,6 @@
 ## Set-up meeting
-2015 Sep 24, Friday, 16:00-17:00 - Minutes
+[2015 Sep 24, Friday, 16:00-17:00]
+(https://docs.google.com/document/d/1h_uOzITY48J25M8xLXqhEMeMihlawnU6MnmM8BNciOc/edit)
 ## Kick-off meeting
 2015 Sep 28, Wednesday, 15:30-17:30
 ## Regular meeting
