@@ -30,6 +30,8 @@
 * Documentation
 * Questionnaire
 
+***
+
 ### KONG Yu Ching
 #### Nickname - Crescent
 #### Skills
@@ -46,6 +48,8 @@
 * Documentation
 * Technical Support
 
+***
+
 ### KWAN Leung Yu
 #### Nickname - Anson
 #### Skills
@@ -60,6 +64,8 @@
 #### Role
 * Front-end Designer
 
+***
+
 ### Yip Kai Yan
 #### Nickname - Eunice
 #### Skills
@@ -73,6 +79,8 @@
 #### Role
 * Documentation
 
+***
+
 ### XU Haiyan
 #### Nickname - Sonia
 #### Skills
@@ -84,6 +92,8 @@
 
 #### Role
 * Programmer
+
+***
 
 ### ZHENG Haoyu
 #### Nickname - Peter Rats
