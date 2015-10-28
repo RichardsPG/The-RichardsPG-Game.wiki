@@ -1,3 +1,7 @@
+**Blog**
+
+[Team Blog](http://rpginprogress.blogspot.hk/)
+
 **Report**
 
 [Phase One Report](https://docs.google.com/document/d/1h_uOzITY48J25M8xLXqhEMeMihlawnU6MnmM8BNciOc/edit)
