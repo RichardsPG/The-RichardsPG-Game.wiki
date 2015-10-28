@@ -18,7 +18,7 @@ Regular meeting
 
 [2015 Oct 9, Friday, 15:30-17:00](https://docs.google.com/document/d/172SY8hyA-8HnCY9Yf8YH4TCSAcum77aHfoR1Z7mwmJE/edit)
 
-2015 Oct 14, Friday, 15:30-17:00 (discuss phase 1 report)
+[2015 Oct 14, Wednesday, 15:30-17:00](https://docs.google.com/document/d/1CxSlXKe-pCwMssJvpUokq-ke87plD88XO_wHDXyjyhk/edit) (discuss phase 1 report)
 
 2015 Oct 16, Friday, 15:30-17:00
 
