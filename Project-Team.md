@@ -51,6 +51,7 @@
 ***
 
 ### KWAN Leung Yu
+![anson](http://www2.comp.polyu.edu.hk/~13068458d/ISD/anson.png)
 #### Nickname - Anson
 #### Skills
 * Documentation
