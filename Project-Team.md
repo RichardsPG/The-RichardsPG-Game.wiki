@@ -1,5 +1,5 @@
 ### CHEUNG Ka Man
-![anson](http://www2.comp.polyu.edu.hk/~13068458d/ISD/din.png)
+![din](http://www2.comp.polyu.edu.hk/~13068458d/ISD/din.png)
 #### Nickname - Din姐
 #### Skills
 * Marketing promotion
@@ -18,6 +18,7 @@
 ***
 
 ### CHAN Hoi Wan
+![iris](http://www2.comp.polyu.edu.hk/~13068458d/ISD/iris.png)
 #### Nickname - Iris
 #### Skills
 * Communication 
@@ -34,7 +35,7 @@
 ***
 
 ### KONG Yu Ching
-![anson](http://www2.comp.polyu.edu.hk/~13068458d/ISD/cre.png)
+![cre](http://www2.comp.polyu.edu.hk/~13068458d/ISD/cre.png)
 #### Nickname - Crescent
 #### Skills
 * Promotion
@@ -70,7 +71,7 @@
 ***
 
 ### Yip Kai Yan
-![anson](http://www2.comp.polyu.edu.hk/~13068458d/ISD/eunice.png)
+![eunice](http://www2.comp.polyu.edu.hk/~13068458d/ISD/eunice.png)
 #### Nickname - Eunice
 #### Skills
 * Documentation
@@ -86,6 +87,7 @@
 ***
 
 ### XU Haiyan
+![sonia](http://www2.comp.polyu.edu.hk/~13068458d/ISD/sonia.png)
 #### Nickname - Sonia
 #### Skills
 * Documentation
@@ -100,6 +102,7 @@
 ***
 
 ### ZHENG Haoyu
+![peter](http://www2.comp.polyu.edu.hk/~13068458d/ISD/peter.png)
 #### Nickname - Peter Rats
 #### Skills
 * Video Design
