@@ -6,7 +6,7 @@
 
 [Phase One Report](https://docs.google.com/document/d/1h_uOzITY48J25M8xLXqhEMeMihlawnU6MnmM8BNciOc/edit)
 
-[Status Report - Oct 22](https://docs.google.com/document/d/15maG6eLKfFGgexxtkdaaIOhEZbjujfc0Hes05bG0uho/edit)
+[Status Report - Oct 30](https://docs.google.com/document/d/15maG6eLKfFGgexxtkdaaIOhEZbjujfc0Hes05bG0uho/edit)
 
 **Meeting**
 
@@ -22,7 +22,7 @@ Regular meeting
 
 [2015 Oct 9, Fri, 15:30-17:00](https://docs.google.com/document/d/172SY8hyA-8HnCY9Yf8YH4TCSAcum77aHfoR1Z7mwmJE/edit)
 
-[2015 Oct 14, Wed, 15:30-17:00](https://docs.google.com/document/d/1CxSlXKe-pCwMssJvpUokq-ke87plD88XO_wHDXyjyhk/edit) (discuss phase 1 report)
+[2015 Oct 14, Wed, 15:30-17:00](https://docs.google.com/document/d/1CxSlXKe-pCwMssJvpUokq-ke87plD88XO_wHDXyjyhk/edit)
 
 [2015 Oct 16, Fri, 15:30-17:00](https://docs.google.com/document/d/1ETbBCfe7q4HmEN2b_rGfao9dKeRS8xtCGGFfwRbhRsU/edit)
 
