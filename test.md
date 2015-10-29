@@ -1,0 +1,1 @@
+![test image](http://www2.comp.polyu.edu.hk/~13027272d/polyhack/image/trophy.png)
