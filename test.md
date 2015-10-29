@@ -1,1 +1,0 @@
-![test image](http://www2.comp.polyu.edu.hk/~13068458d/ISD/anson.png)
