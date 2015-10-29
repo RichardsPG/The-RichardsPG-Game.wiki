@@ -1,4 +1,5 @@
 ### CHEUNG Ka Man
+![anson](http://www2.comp.polyu.edu.hk/~13068458d/ISD/din.png)
 #### Nickname - Din姐
 #### Skills
 * Marketing promotion
@@ -33,6 +34,7 @@
 ***
 
 ### KONG Yu Ching
+![anson](http://www2.comp.polyu.edu.hk/~13068458d/ISD/cre.png)
 #### Nickname - Crescent
 #### Skills
 * Promotion
@@ -68,6 +70,7 @@
 ***
 
 ### Yip Kai Yan
+![anson](http://www2.comp.polyu.edu.hk/~13068458d/ISD/eunice.png)
 #### Nickname - Eunice
 #### Skills
 * Documentation
