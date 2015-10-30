@@ -10,6 +10,8 @@
 #### Interests
 * Learn new things
 * Communicate with others
+* Eat buffet
+* Shopping
 
 #### Role
 * Leader
@@ -45,7 +47,8 @@
 
 #### Interests
 * Communicate with people
-* Reading
+* Cycling
+* Eat potato chips
 
 #### Role
 * Documentation
@@ -80,6 +83,7 @@
 
 #### Interests
 * Travelling
+* Eat buffet
 
 #### Role
 * Documentation
