@@ -27,3 +27,6 @@ Regular meeting
 [2015 Oct 23, Fri, 15:00-17:00](https://docs.google.com/document/d/11_qMp3jY2Xy-aVIcyiw6AKhu7xubx0W9A4JjGXrvIGw/edit)
 
 [2015 Oct 30, Fri, 12:30-13:30](https://docs.google.com/document/d/1e9Hb6Q3fIVAQ6kpcidRITEnpjgVMMyw6DiSsNgXS5e0/edit)
+
+[2015 Oct 6, Fri, 15:30-16:00]
+(https://docs.google.com/document/d/1beksFSFpxVK2Kjuk_FjnXEC018cjnn8YGRMkuAnTDyU/edit)
