@@ -2,6 +2,6 @@ Welcome to the The-RichardsPG-Game wiki!
 
 # Announcements
 ### Next internal meeting:
-* Date: 2015 Nov 6, Friday
-* Time: 15:30-17:00
+* Date: 2015 Nov 26, Thursday
+* Time: 14:30-15:30
 * Venue: P505
