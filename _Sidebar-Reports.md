@@ -33,3 +33,6 @@ Regular meeting
 
 [2015 Nov 13, Fri, 13:30-13:45]
 (https://docs.google.com/document/d/1OFPQaHdpNbRlLVbo4fjI3V6uq_L3tOKkUCHswBNa1Wo/edit?usp=drive_web)
+
+[2015 Nov 17, Tue, 14:30-15:30]
+(https://docs.google.com/document/d/1HH5fcSh5jRHL2H2SoFWCu8H7mDaFzA68kjmPmbv99EI/edit)
